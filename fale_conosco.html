@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Fale Conosco - Cafeteria | RA: 1217827-1 - Gabriel Narcelio Rodrigues</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Fale Conosco sobre Animes</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="links.html">Links</a></li>
+                <li><a href="imagens.html">Imagens</a></li>
+                <li><a href="fale_conosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form action="#" method="post">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome"><br><br>
+
+            <label>Você assiste animes?</label><br>
+            <input type="radio" id="sim" name="assiste" value="sim">
+            <label for="sim">Sim</label>
+            <input type="radio" id="nao" name="assiste" value="nao">
+            <label for="nao">Não</label><br><br>
+
+            <label for="genero">Gênero favorito:</label><br>
+            <select id="genero" name="genero">
+                <option value="shounen">Shounen</option>
+                <option value="shoujo">Shoujo</option>
+                <option value="isekai">Isekai</option>
+                <option value="seinen">Seinen</option>
+            </select><br><br>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>
