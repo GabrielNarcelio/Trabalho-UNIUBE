@@ -25,11 +25,11 @@
 2. **Passos para execução:**
    - Baixe ou clone este repositório do GitHub:
      ```sh
-     git clone https://github.com/seu-usuario/seu-repositorio.git
+     git clone https://github.com/GabrielNarcelio/Trabalho-UNIUBE.git
      ```
    - Acesse a pasta do projeto:
      ```sh
-     cd seu-repositorio
+     cd Trabalho-UNIUBE
      ```
    - Abra o arquivo `index.html` em seu navegador. Você pode dar um duplo clique no arquivo ou clicar com o botão direito e escolher "Abrir com" > "Navegador".
 
